@@ -45,4 +45,11 @@ A simple iOS shopping list application that lets you manage grocery items by cat
 1. In Xcode, select the **ShoppingListTests** scheme or ensure the test target is built with the app.
 2. Run tests: **Product → Test** (or press **⌘U**).
 
+
+
+https://github.com/user-attachments/assets/6432ca50-5e54-4cab-9bc1-218e5a9d684b
+
+
+
+
 Unit tests cover validation (empty name, duplicates, same name different category, and edit exclusion).
